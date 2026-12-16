@@ -29,7 +29,7 @@ class Extensionlist extends AbstractEntity
     protected $title = '';
     protected $version = '';
     protected $integerVersion = 0;
-    protected $reviewState = '';
+    protected $reviewState = 0;
     protected $lastUpdated = 0;
 
     /**
