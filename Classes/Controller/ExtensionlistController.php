@@ -122,7 +122,7 @@ class ExtensionlistController extends ActionController
      */
     public function getInsecureExtensions(): QueryResult
     {
-        return $this->extensionlistRepository->findByReviewState(-1);
+        return $this->extensionlistRepository->findBy(['reviewState' => -1]);
     }
 
     /**
